@@ -4,7 +4,6 @@ import { hasPartialYearSince, yearsSince } from "../util/dates.js";
 const PORTRAIT_PIXELS = 1080;
 const PORTRAIT_SMALL_PIXELS = 800;
 const PORTRAIT_SIZES = "(max-width: 768px) 258px, 381px";
-const LABEL_SEPARATOR = " · ";
 
 function formatTenure(years, hasPartialYear) {
   const plusMarker = hasPartialYear ? "+" : "";
@@ -21,14 +20,14 @@ function renderActions({ resume }) {
     }),
     createElement("a", {
       className: "btn btn--ghost",
+      text: "Get in touch",
+      attributes: { href: "#contact" },
+    }),
+    resume && createElement("a", {
+      className: "hero__resume",
       text: "Download résumé",
       attributes: { href: resume, download: "" },
     }),
-    createElement("a", {
-        className: "hero__resume",
-        text: "Get in touch",
-        attributes: { href: "#contact" },
-      }),
   ]);
 }
 
@@ -39,7 +38,7 @@ export function renderHero(profile) {
     location,
     headlineLines,
     introduction,
-    heroLabels,
+    heroCredentials,
     photo,
     photoSmall,
     links,
@@ -56,7 +55,12 @@ export function renderHero(profile) {
       headlineLines.map((line) => createElement("span", { text: line })),
     ),
     createElement("p", { className: "hero__description", text: introduction }),
-    createElement("p", { className: "hero__labels", text: heroLabels.join(LABEL_SEPARATOR) }),
+    createElement("p", { className: "hero__labels" },
+      heroCredentials.flatMap((credential, index) => [
+        index > 0 && " | ",
+        createElement("a", { text: credential, attributes: { href: "#credentials" } }),
+      ]),
+    ),
     renderActions(links),
   ]);
 

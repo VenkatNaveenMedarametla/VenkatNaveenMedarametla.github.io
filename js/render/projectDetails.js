@@ -1,12 +1,11 @@
 import { PROJECT_DIALOG_TITLE_ID } from "../constants.js";
-import { createElement, createExternalLink } from "./dom.js";
+import { createElement } from "./dom.js";
 
 export function renderProjectDetails({ title, details }) {
-  const sections = details.sections.map(({ title, text, link }) =>
+  const sections = details.sections.map(({ title, text }) =>
     createElement("section", { className: "project-dialog__section" }, [
       createElement("h3", { className: "project-dialog__label", text: title }),
       createElement("p", { text }),
-      link && createExternalLink(link.label, link.href, "project-card__action"),
     ]),
   );
   return [

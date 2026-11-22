@@ -7,7 +7,6 @@ export function renderContact({ links }) {
       links.email && createElement("li", {}, [createElement("a", { className: "btn btn--primary", attributes: { href: links.email }, text: "Email me" })]),
       createElement("li", {}, [createExternalLink("Message me on LinkedIn", links.linkedin, "btn btn--ghost")]),
       createElement("li", {}, [createExternalLink("Visit my GitHub", links.github, "btn btn--ghost")]),
-      createElement("li", {}, [createElement("a", { className: "contact-resume", attributes: { href: links.resume, download: "" }, text: "Download résumé (PDF)" })]),
     ]),
   ]);
 }

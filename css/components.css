@@ -888,12 +888,11 @@
 
 .project-dialog__title { margin-top: .5rem; }
 
-@media (max-width: 768px) {
-  .hero {
-    padding-block: 2.25rem;
-    gap: 1.25rem;
-    --portrait-diameter: clamp(100px, 23vw, 150px);
-  }
-  .hero__meta { margin-bottom: 1rem; }
-  .hero__actions { margin-top: 1.25rem; gap: .75rem; }
+.programme {
+  max-width: 72ch;
+  border-inline-start: 2px solid var(--color-accent);
+  padding-inline-start: var(--space-4);
 }
+
+.programme > p { margin: .5rem 0; }
+.programme__status { font-weight: 600; }
