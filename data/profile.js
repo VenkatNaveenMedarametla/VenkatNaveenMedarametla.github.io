@@ -30,7 +30,7 @@ export const profile = {
   headlineLines: ["Engineering", "what’s next."],
   introduction:
     "I’m a Senior Software Engineer II at Berkadia, where I build and optimize prompts for our internal document extraction engine. I work with users to identify the fields they need and test how accurately the engine extracts them. My broader work spans full-stack applications, real-time Salesforce integrations, and monitoring with Grafana and Kubernetes.",
-  heroCredentials: ["Certificate in Agentic AI – IIT Bombay (issuance pending)", "Certified Salesforce Developer"],
+  heroCredentials: ["Certificate in Agentic AI – IIT Bombay", "Certified Salesforce Developer"],
   photo: "assets/profile.jpg",
   photoSmall: "assets/profile-800.jpg",
   careerStartDate: "2019-02-01",
@@ -60,7 +60,7 @@ export const profile = {
       category: "IIT Bombay · Team capstone",
       title: "US Filings Analyst Desk",
       summary: "I built the data pipeline, search, and analyst memory for a team research tool. Analysts can trace a passage to its SEC filing and carry their preferences into the next review.",
-      technologies: ["Hybrid retrieval (RAG)", "Chroma", "SQLite"],
+      technologies: ["Hybrid retrieval (RAG)", "Chroma", "SQLite", "LangGraph", "LangChain", "Python", "BM25", "Reciprocal rank fusion"],
       sourceUrl: "https://github.com/VenkatNaveenMedarametla/US-Filings-Analyst-Desk",
       details: {
         context: "IIT Bombay · Agentic AI team capstone",
@@ -184,19 +184,19 @@ export const profile = {
   expertise: [
     {
       category: "AI & document extraction",
-      items: ["Prompt development and optimization", "Gold-standard evaluation", "Azure AI agents", "Azure Document Intelligence", "Hybrid retrieval (RAG)", "Persistent agent memory", "FastAPI integration", "Multimodal agent orchestration"],
+      items: ["Prompt engineering", "Gold-standard evaluation", "Model Context Protocol (MCP)", "Hybrid retrieval (RAG)", "Persistent agent memory", "FastAPI integration", "Multimodal agent orchestration"],
     },
     {
       category: "Full-stack engineering",
-      items: ["JavaScript", "TypeScript", "React", "Node.js", "Express.js", "REST APIs", "Handlebars.js"],
+      items: ["JavaScript", "Node.js", "TypeScript", "React", "Express.js", "REST APIs", "Python", "Handlebars.js"],
     },
     {
       category: "Salesforce & integration",
-      items: ["Salesforce", "Apex", "Lightning Web Components", "Salesforce CLI", "Model Context Protocol (MCP)"],
+      items: ["Salesforce", "Apex", "Lightning Web Components", "Salesforce CLI"],
     },
     {
       category: "Data & search",
-      items: ["Python", "OpenSearch", "Elasticsearch", "MySQL", "Event sourcing", "CQRS"],
+      items: ["OpenSearch", "Elasticsearch", "MySQL", "Event sourcing", "CQRS"],
     },
     {
       category: "Cloud & delivery",
@@ -204,11 +204,11 @@ export const profile = {
     },
     {
       category: "Observability & practices",
-      items: ["Grafana dashboards and alerts", "Kubernetes workload monitoring", "Kibana", "Agile", "HLD & LLD", "Test-driven development", "Mocha", "Documentation"],
+      items: ["Grafana dashboards and alerts", "Kubernetes workload monitoring", "Kibana", "Agile", "HLD & LLD", "Test-driven development", "Mocha", "Datadog"],
     },
   ],
 
-  dailyTools: ["Cursor", "VS Code", "DBeaver", "Postman"],
+  dailyTools: ["Cursor", "VS Code", "DBeaver", "Postman", "Lens", "Lucid Chart"],
 
   education: [
     {
