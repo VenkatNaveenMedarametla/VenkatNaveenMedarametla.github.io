@@ -56,9 +56,9 @@ export function renderHero(profile) {
     ),
     createElement("p", { className: "hero__description", text: introduction }),
     createElement("p", { className: "hero__labels" },
-      heroCredentials.flatMap((credential, index) => [
+      heroCredentials.flatMap(({ label, href }, index) => [
         index > 0 && " | ",
-        createElement("a", { text: credential, attributes: { href: "#credentials" } }),
+        createElement("a", { text: label, attributes: { href } }),
       ]),
     ),
     renderActions(links),

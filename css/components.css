@@ -889,10 +889,11 @@
 .project-dialog__title { margin-top: .5rem; }
 
 .programme {
+  scroll-margin-top: calc(var(--header-height) + var(--space-4));
   max-width: 72ch;
   border-inline-start: 2px solid var(--color-accent);
   padding-inline-start: var(--space-4);
 }
 
 .programme > p { margin: .5rem 0; }
-.programme__status { font-weight: 600; }
+.programme .project-links { margin-top: var(--space-3); }

@@ -1,11 +1,11 @@
-import { profile } from "../data/profile.js?v=hero-original-layout";
+import { profile } from "../data/profile.js?v=iit-bombay-certificate";
 import { renderAbout } from "./render/about.js";
 import { renderContact } from "./render/contact.js?v=hero-resume";
-import { renderCredentials } from "./render/credentials.js";
+import { renderCredentials } from "./render/credentials.js?v=iit-bombay-certificate";
 import { renderExperience } from "./render/experience.js";
 import { renderExpertise } from "./render/expertise.js";
 import { renderFooter } from "./render/footer.js";
-import { renderHero } from "./render/hero.js?v=hero-original-layout";
+import { renderHero } from "./render/hero.js?v=iit-bombay-certificate";
 import { renderNavItems } from "./render/header.js";
 import { renderLeadership } from "./render/leadership.js";
 import { renderRecognition } from "./render/awards.js";

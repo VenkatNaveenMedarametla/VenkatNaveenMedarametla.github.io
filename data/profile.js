@@ -30,7 +30,10 @@ export const profile = {
   headlineLines: ["Engineering", "what’s next."],
   introduction:
     "I’m a Senior Software Engineer II at Berkadia, where I build and optimize prompts for our internal document extraction engine. I work with users to identify the fields they need and test how accurately the engine extracts them. My broader work spans full-stack applications, real-time Salesforce integrations, and monitoring with Grafana and Kubernetes.",
-  heroCredentials: ["Certificate in Agentic AI – IIT Bombay", "Certified Salesforce Developer"],
+  heroCredentials: [
+    { label: "Certificate in Agentic AI – IIT Bombay", href: "#iit-bombay-agentic-ai" },
+    { label: "Certified Salesforce Developer", href: "#credentials" },
+  ],
   photo: "assets/profile.jpg",
   photoSmall: "assets/profile-800.jpg",
   careerStartDate: "2019-02-01",
@@ -221,12 +224,14 @@ export const profile = {
   ],
 
   professionalEducation: {
+    id: "iit-bombay-agentic-ai",
     name: "Certificate in Agentic AI",
-    institution: "IIT Bombay",
-    instructor: "Prof. Arpit Agarwal",
-    period: "June 2026 cohort · Capstone completed November 2026",
-    status: "Coursework and capstone completed · Certificate pending",
-    curriculum: "Studied LLM foundations, retrieval-augmented generation, tool use, orchestration, memory, and multi-agent planning, followed by evaluation, observability, guardrails, and deployment.",
+    institution: "IIT Bombay Educational Outreach",
+    coordinator: "Prof. Arpit Agarwal",
+    period: "13 June to 31 October 2026",
+    credentialId: "18fa",
+    verifyUrl: "https://www.cep.iitb.ac.in/course/certificate/verify/18fa/",
+    curriculum: "Designed AI agents that reason, plan, and use enterprise data, tools, and APIs. The course covered multi-agent workflows, deployment, evaluation, security, and human oversight.",
     projectId: "us-filings",
   },
 
