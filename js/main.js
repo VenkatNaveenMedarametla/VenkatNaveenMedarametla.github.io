@@ -12,6 +12,7 @@ import { renderRecognition } from "./render/awards.js";
 import { renderSelectedWork } from "./render/work.js";
 import { initMobileNav } from "./features/mobileNav.js";
 import { initProjectDialog } from "./features/projectDialog.js";
+import { initRevealOnScroll } from "./features/revealOnScroll.js";
 import { initThemeToggle } from "./features/themeToggle.js";
 
 function renderPage() {
@@ -28,7 +29,7 @@ function renderPage() {
     renderContact(profile),
   );
   document.getElementById("site-nav").replaceChildren(...renderNavItems());
-  document.getElementById("site-footer").replaceChildren(renderFooter(profile.name));
+  document.getElementById("site-footer").replaceChildren(renderFooter(profile.name, profile.links));
 }
 
 function initInteractions() {
@@ -38,6 +39,7 @@ function initInteractions() {
     header: document.querySelector(".site-header"),
   });
   initProjectDialog(profile.projects);
+  initRevealOnScroll();
 }
 
 renderPage();

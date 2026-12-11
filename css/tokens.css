@@ -34,8 +34,6 @@
   --portrait-shift: 2.5%;
   --portrait-backdrop: #dbdede;
   --org-logo-size: 2rem;
-  --card-min-width: 16rem;
-  --project-card-min-width: 22rem;
   --transition-fast: 200ms ease;
 }
 
@@ -43,7 +41,6 @@
   color-scheme: dark;
   --color-bg: #101114;
   --color-surface: #191b20;
-  --color-surface-raised: #191b20;
   --color-border: #2a2d34;
   --color-text: #f4f1ea;
   --color-text-muted: #a8adb7;
@@ -58,13 +55,12 @@
   color-scheme: light;
   --color-bg: #f4f1ea;
   --color-surface: #fffdf8;
-  --color-surface-raised: #fffdf8;
   --color-border: #d9d5ca;
   --color-text: #101114;
   --color-text-muted: #4f5561;
-  --color-accent: #4e7f12;
+  --color-accent: #467210;
   --color-accent-contrast: #ffffff;
-  --color-accent-soft: rgba(78, 127, 18, 0.1);
-  --color-focus: #4e7f12;
+  --color-accent-soft: rgba(70, 114, 16, 0.12);
+  --color-focus: #467210;
   --color-logo-background: #ffffff;
 }

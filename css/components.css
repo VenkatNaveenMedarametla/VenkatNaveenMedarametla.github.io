@@ -44,7 +44,7 @@
 
 .theme-toggle:hover,
 .nav-toggle:hover {
-  background: var(--color-surface-raised);
+  background: var(--color-accent-soft);
 }
 
 .nav-toggle {
@@ -216,11 +216,6 @@
   background: var(--color-accent-soft);
 }
 
-.btn:disabled {
-  opacity: 0.5;
-  cursor: not-allowed;
-}
-
 /* Experience */
 
 .company {
@@ -348,25 +343,14 @@
 
 /* Cards and chips */
 
-.card,
-.expertise-group,
-.education-item,
-.leadership-item,
-.award,
-.project-card {
+.project-card--interactive {
   transition: border-color var(--transition-fast), transform var(--transition-fast);
 }
 
-.card:hover,
-.expertise-group:hover,
-.education-item:hover,
-.leadership-item:hover,
-.award:hover,
 .project-card--interactive:hover {
   border-color: var(--color-accent);
 }
 
-.card,
 .expertise-group,
 .project-card {
   padding: var(--space-4) var(--space-5);
@@ -404,14 +388,12 @@
   color: var(--color-text);
 }
 
-.card__title,
 .expertise-group__title {
   margin: 0;
   font-size: var(--font-size-lg);
   color: var(--color-text);
 }
 
-.card__text,
 .education-item__school,
 .education-item__meta {
   color: var(--color-text-muted);
@@ -493,10 +475,6 @@
   margin: 0;
 }
 
-.leadership-item > .leadership-item__description {
-  margin-top: var(--space-3);
-}
-
 /* Awards */
 
 .awards-list {
@@ -548,8 +526,11 @@
   border-top: 1px solid var(--color-border);
 }
 
-#contact .lead {
-  max-width: none;
+.contact-copy {
+  max-width: 42ch;
+  margin: 0;
+  font-size: var(--font-size-lg);
+  color: var(--color-text-muted);
 }
 
 .contact-links {
@@ -564,6 +545,31 @@
 .contact-links .btn {
   padding: var(--space-2) var(--space-4);
   font-size: var(--font-size-sm);
+}
+
+/* Footer */
+
+.site-footer__content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-5);
+}
+
+.site-footer__text {
+  margin: 0;
+}
+
+.site-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+}
+
+.site-footer__links a {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
 }
 
 /* Recognition groups */
@@ -702,6 +708,30 @@
   background: rgba(16, 17, 20, 0.72);
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  .project-dialog[open] {
+    animation: dialog-in 160ms ease-out;
+  }
+
+  @keyframes dialog-in {
+    from {
+      opacity: 0;
+      transform: translateY(6px) scale(0.99);
+    }
+  }
+
+  .reveal-init {
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 480ms ease, transform 480ms ease;
+  }
+
+  .reveal-init.reveal-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 .project-dialog__title {
   font-size: var(--font-size-2xl);
   margin-bottom: var(--space-3);
@@ -742,7 +772,7 @@
 .expertise-group {
   display: grid;
   align-content: start;
-  gap: var(--space-4);
+  gap: var(--space-3);
 }
 
 .daily-tools {
@@ -770,6 +800,12 @@
 .leadership-item__org {
   margin: 0;
   font-size: var(--font-size-sm);
+}
+
+.leadership-entry .org-logo {
+  width: 1.5rem;
+  height: 1.5rem;
+  padding: 0;
 }
 
 .leadership-item__period {

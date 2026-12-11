@@ -3,7 +3,7 @@ import { hasPartialYearSince, yearsSince } from "../util/dates.js";
 
 const PORTRAIT_PIXELS = 1080;
 const PORTRAIT_SMALL_PIXELS = 800;
-const PORTRAIT_SIZES = "(max-width: 768px) 258px, 381px";
+const PORTRAIT_SIZES = "(max-width: 768px) 190px, 320px";
 
 function formatTenure(years, hasPartialYear) {
   const plusMarker = hasPartialYear ? "+" : "";
@@ -75,6 +75,8 @@ export function renderHero(profile) {
           alt: `Portrait of ${name}`,
           width: PORTRAIT_PIXELS,
           height: PORTRAIT_PIXELS,
+          fetchpriority: "high",
+          decoding: "async",
         },
       }),
     ]),

@@ -36,12 +36,13 @@ export function initProjectDialog(projects) {
     syncDialog();
   });
 
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+
   dialog.addEventListener("close", () => {
     if (dialog.open) return;
-    if (location.hash === activeHash) {
-      if (history.state?.portfolioProject === activeHash) history.back();
-      else history.replaceState(null, "", "#work");
-    }
+    if (location.hash === activeHash) history.replaceState(null, "", "#work");
     const fallback = document.querySelector(`#work a[href="${activeHash}"]`);
     (trigger?.isConnected ? trigger : fallback)?.focus();
     trigger = null;
